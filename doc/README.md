@@ -26,7 +26,7 @@ A design decision is not an implementation. A successful bench observation is no
 | [Verification Matrix](05_Testing_Validation/Verification_Matrix.md) | Requirements, test methods, evidence, and status | Planned |
 | [Engineering Decision Register](07_Decisions_Changes/Engineering_Decision_Register.md) | Architecture and implementation decisions | Mixed; verification pending |
 | [Document Register](09_Documentation/Document_Register.csv) | Index of project documentation | Established |
-| [Consolidated Technical Record](all.txt) | Complete source draft and development history | Draft |
+| [Consolidated Technical Record](consolidated.md) | Complete source draft and development history | Draft |
 
 ## Highest-priority verification
 
