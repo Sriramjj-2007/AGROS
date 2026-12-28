@@ -876,13 +876,13 @@ The following tasks represent the next major implementation and verification act
 
 ## 14.3 HMI
 
-- [*] Integrate the 5-inch display.
+- [x] Integrate the 5-inch display.
 - [ ] Verify XPT2046 touch input.
-- [*] Develop the local dashboard.
-- [*] Integrate joystick navigation.
-- [*] Add sensor-node selection.
-- [*] Add irrigation controls.
-- [*] Add alert visualization.
+- [x] Develop the local dashboard.
+- [x] Integrate joystick navigation.
+- [x] Add sensor-node selection.
+- [x] Add irrigation controls.
+- [x] Add alert visualization.
 
 ## 14.4 Agricultural Intelligence
 
@@ -903,8 +903,8 @@ The following tasks represent the next major implementation and verification act
 - [ ] Implement manual irrigation.
 - [ ] Implement command acknowledgement.
 - [ ] Add runtime protection.
-- [ ] Integrate water-level sensing.
-- [ ] Validate the complete irrigation workflow.
+- [x] Integrate water-level sensing.
+- [x] Validate the complete irrigation workflow.
 
 ## 14.6 Remote Communication
 
@@ -924,7 +924,7 @@ This section preserves the currently recorded configurations.
 ## EPU
 
 - Hardware: Raspberry Pi 5.
-- RAM: 8 GB.
+- RAM: 4 GB.
 - Hostname: `FarmOS`.
 - Operating system: Raspberry Pi OS Legacy Lite 64-bit.
 - Kernel: `6.12.109+rpt-rpi-2712`.
