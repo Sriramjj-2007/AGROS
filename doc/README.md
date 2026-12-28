@@ -2,7 +2,7 @@
 
 This directory contains the engineering documentation for Agros, a modular edge-AI smart agriculture platform.
 
-The consolidated technical draft is [consolidated](consolidated.md). It should be treated as source material pending repository, hardware, and test verification.
+The consolidated technical draft is [here](consolidated.md). It should be treated as source material pending repository, hardware, and test verification.
 
 ## Evidence convention
 
