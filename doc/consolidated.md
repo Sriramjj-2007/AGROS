@@ -876,13 +876,13 @@ The following tasks represent the next major implementation and verification act
 
 ## 14.3 HMI
 
-- [ ] Integrate the 5-inch display.
+- [*] Integrate the 5-inch display.
 - [ ] Verify XPT2046 touch input.
-- [ ] Develop the local dashboard.
-- [ ] Integrate joystick navigation.
-- [ ] Add sensor-node selection.
-- [ ] Add irrigation controls.
-- [ ] Add alert visualization.
+- [*] Develop the local dashboard.
+- [*] Integrate joystick navigation.
+- [*] Add sensor-node selection.
+- [*] Add irrigation controls.
+- [*] Add alert visualization.
 
 ## 14.4 Agricultural Intelligence
 
