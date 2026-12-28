@@ -854,66 +854,66 @@ The following tasks represent the next major implementation and verification act
 
 ## 14.1 Sensor Network
 
-- [ ] Finalize the STN hardware.
-- [ ] Record the exact soil-moisture sensor model.
-- [ ] Calibrate the sensor.
-- [ ] Establish the telemetry packet format.
-- [ ] Add multiple STN addresses.
-- [ ] Measure communication reliability.
-- [ ] Test communication at different distances.
-- [ ] Establish node-health monitoring.
+- Finalize the STN hardware.
+- Record the exact soil-moisture sensor model.
+- Calibrate the sensor.
+- Establish the telemetry packet format.
+- Add multiple STN addresses.
+- Measure communication reliability.
+- Test communication at different distances.
+- Establish node-health monitoring.
 
 ## 14.2 EPU
 
-- [ ] Verify the complete Raspberry Pi environment.
-- [ ] Implement the serial ingestion pipeline.
-- [ ] Verify MQTT message delivery.
-- [ ] Establish the telemetry data schema.
-- [ ] Implement local persistent storage.
-- [ ] Add device registration.
-- [ ] Implement sensor-data processing.
-- [ ] Add fault and error logging.
+- Verify the complete Raspberry Pi environment.
+- Implement the serial ingestion pipeline.
+- Verify MQTT message delivery.
+- Establish the telemetry data schema.
+- Implement local persistent storage.
+- Add device registration.
+- Implement sensor-data processing.
+- Add fault and error logging.
 
 ## 14.3 HMI
 
-- [x] Integrate the 5-inch display.
-- [ ] Verify XPT2046 touch input.
-- [x] Develop the local dashboard.
-- [x] Integrate joystick navigation.
-- [x] Add sensor-node selection.
-- [x] Add irrigation controls.
-- [x] Add alert visualization.
+- Integrate the 5-inch display.
+- Verify XPT2046 touch input.
+- Develop the local dashboard.
+- Integrate joystick navigation.
+- Add sensor-node selection.
+- Add irrigation controls.
+- Add alert visualization.
 
 ## 14.4 Agricultural Intelligence
 
-- [ ] Define crop-specific requirements.
-- [ ] Identify suitable disease-detection datasets.
-- [ ] Evaluate disease-detection models.
-- [ ] Investigate pest identification.
-- [ ] Investigate nutrient-deficiency identification.
-- [ ] Implement irrigation decision logic.
-- [ ] Establish drought and heat-risk calculations.
-- [ ] Develop flood-risk monitoring.
+- Define crop-specific requirements.
+- Identify suitable disease-detection datasets.
+- Evaluate disease-detection models.
+- Investigate pest identification.
+- Investigate nutrient-deficiency identification.
+- Implement irrigation decision logic.
+- Establish drought and heat-risk calculations.
+- Develop flood-risk monitoring.
 
 ## 14.5 Irrigation
 
-- [ ] Finalize the irrigation controller.
-- [ ] Select actuators.
-- [ ] Define electrical protection.
-- [ ] Implement manual irrigation.
-- [ ] Implement command acknowledgement.
-- [ ] Add runtime protection.
-- [x] Integrate water-level sensing.
-- [x] Validate the complete irrigation workflow.
+- Finalize the irrigation controller.
+- Select actuators.
+- Define electrical protection.
+- Implement manual irrigation.
+- Implement command acknowledgement.
+- Add runtime protection.
+- Integrate water-level sensing.
+- Validate the complete irrigation workflow.
 
 ## 14.6 Remote Communication
 
-- [ ] Select the GSM module.
-- [ ] Verify cellular connectivity.
-- [ ] Define the notification format.
-- [ ] Implement alert delivery.
-- [ ] Develop remote monitoring.
-- [ ] Add communication-failure handling.
+- Select the GSM module.
+- Verify cellular connectivity.
+- Define the notification format.
+- Implement alert delivery.
+- Develop remote monitoring.
+- Add communication-failure handling.
 
 ---
 
@@ -949,7 +949,6 @@ This section preserves the currently recorded configurations.
 ## Raspberry Pi Communication
 
 - Interface: USB serial.
-- Device: `/dev/ttyUSB0`.
 - Baud rate: 115200.
 
 ## MQTT
